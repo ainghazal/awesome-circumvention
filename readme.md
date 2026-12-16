@@ -41,6 +41,7 @@
 
 ### Clients
 
+- [Aether Next](https://github.com/deathline94/aether-next) Free open-source (AGPL-3.0) anti-censorship client for Windows and Android, no server, config or account needed. Uses MASQUE, WireGuard, Gool, Tor and Psiphon with anti-DPI obfuscation; GUI shell around the official CluvexStudio/Aether core.
 - [AmneziaVPN](https://github.com/amnezia-vpn/amnezia-client) Amnezia is an
 open-source VPN client, with a key feature that enables you to deploy your
 own VPN server. It uses the OpenVPN, WireGuard, Shadowsocks, IKev2 and Cloak
