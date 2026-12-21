@@ -38,6 +38,7 @@
 ### Provisioning
 
 - [Outline Server](https://github.com/Jigsaw-Code/outline-server) An Outline server runs instances of Shadowsocks proxies and provides an API used by the Outline Manager application.
+- [VPNSmith VLESS Reality config generator](https://www.vpnsmith.com/en/tools/vless-reality-config-generator) Free browser-based generator for Xray VLESS + Reality server and client configs (keys and short IDs created locally, nothing uploaded).
 
 ### Clients
 
