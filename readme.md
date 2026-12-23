@@ -47,6 +47,7 @@ own VPN server. It uses the OpenVPN, WireGuard, Shadowsocks, IKev2 and Cloak
 protocols. 
 - [psiphon](https://github.com/Psiphon-Inc/psiphon)
 - [warp-plus](https://github.com/bepass-org/warp-plus) Warp-Plus is an open-source implementation of Cloudflare's Warp, enhanced with Psiphon integration for circumventing censorship.
+- [Veloce](https://github.com/frank-vpl/Veloce) Free, open-source VPN client for Android, with a [desktop version](https://github.com/frank-vpl/Veloce-Desktop) for Windows, Linux and macOS. Powered by the sing-box (Hiddify) Core for subscription/share-link protocols, plus Aether Core profiles for a free Cloudflare WARP connection with automatic endpoint scanning and no config needed.
 
 ## Libraries
 
